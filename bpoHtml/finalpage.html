@@ -1,0 +1,118 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Track Your Order | Trends</title>
+    <link rel="stylesheet" href="/CSS/finalpage.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <h2>Track Order</h2>
+        <span class="order-id">Order ID: <strong id="orderId">---</strong></span>
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="grid">
+
+        <!-- LEFT : ORDER STATUS -->
+        <div class="card status-card">
+            <h3>Order Status</h3>
+
+            <div class="status-bar">
+                <div class="progress"></div>
+            </div>
+
+            <ul class="status-list">
+                <li class="active">
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Order Confirmed</strong>
+                        <p>Your order has been placed successfully</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Packed</strong>
+                        <p>Your item is being packed</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Shipped</strong>
+                        <p>Order handed over to courier partner</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Out for Delivery</strong>
+                        <p>Delivery executive is on the way</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Delivered</strong>
+                        <p>Package delivered successfully</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <!-- RIGHT : ORDER DETAILS -->
+        <div class="card details-card">
+
+            <h3>Order Details</h3>
+
+            <div class="product-row">
+            <img id="productImage" alt="Product">
+                <div>
+                    <h4 id="productName">Product Name</h4>
+                    <p>Size: <span id="productSize"></span></p>
+                    <p class="price">₹<span id="amount"></span></p>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="info-row">
+                <span>Payment Method</span>
+                <strong id="paymentMethod"></strong>
+            </div>
+
+            <div class="info-row">
+                <span>Order Date</span>
+                <strong id="orderDate"></strong>
+            </div>
+
+            <div class="info-row">
+                <span>Expected Delivery</span>
+                <strong id="deliveryDate"></strong>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ACTION -->
+    <button class="home-btn" onclick="goHome()">Continue Shopping</button>
+
+    <p id="noOrderMsg" class="error-msg">
+        No order found. Please place an order first.
+    </p>
+
+</div>
+
+<script src="/JS/finalpage.js"></script>
+</body>
+</html>
